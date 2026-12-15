@@ -8,6 +8,8 @@
 
 <a href="https://basuraj.tech.c0m.to"><img src="https://img.shields.io/badge/▶_VISIT_THE_SITE-basuraj.tech.c0m.to-3b82f6?style=for-the-badge" alt="Visit the site"></a>
 
+<a href="https://github.com/MrBasuraj"><img src="https://img.shields.io/github/followers/MrBasuraj?label=Follow&style=social" alt="Follow"></a> <a href="https://github.com/MrBasuraj/taurus"><img src="https://img.shields.io/github/stars/MrBasuraj/taurus?style=social" alt="Stars"></a>
+
 ![Games](https://img.shields.io/badge/games-19-ff2d95?style=flat-square) ![Tools](https://img.shields.io/badge/tools-9-22c55e?style=flat-square) ![Price](https://img.shields.io/badge/price-100%25_free-f59e0b?style=flat-square) ![Mobile](https://img.shields.io/badge/works_on-mobile_%26_PC-8b5cf6?style=flat-square)
 
 <img src="screenshots/home.jpg" width="80%" alt="Home page">
@@ -92,7 +94,7 @@ Chat with AI, get homework help, solve math step by step and generate images, al
 Found a bug or have an idea for a new game or tool?
 👉 [Open an issue](../../issues) or use the [Contact page](https://basuraj.tech.c0m.to/contactus).
 
-⭐ **If you enjoy the site, star this repo!** It really helps.
+⭐ **If you enjoy the site, star this repo** and [**follow @MrBasuraj**](https://github.com/MrBasuraj) for new games!
 
 ---
 
