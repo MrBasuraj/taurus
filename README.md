@@ -13,7 +13,7 @@
 
 <a href="https://github.com/MrBasuraj"><img src="https://img.shields.io/github/followers/MrBasuraj?label=Follow&style=social" alt="Follow"></a> <a href="https://github.com/MrBasuraj/taurus"><img src="https://img.shields.io/github/stars/MrBasuraj/taurus?style=social" alt="Stars"></a>
 
-![Games](https://img.shields.io/badge/games-19-ff7c24?style=flat-square) ![Tools](https://img.shields.io/badge/tools-9-ffc46b?style=flat-square) ![Price](https://img.shields.io/badge/price-100%25_free-e8641a?style=flat-square) ![Mobile](https://img.shields.io/badge/works_on-mobile_%26_PC-b89a80?style=flat-square)
+![Games](https://img.shields.io/badge/games-18-ff7c24?style=flat-square) ![Tools](https://img.shields.io/badge/tools-9-ffc46b?style=flat-square) ![Price](https://img.shields.io/badge/price-100%25_free-e8641a?style=flat-square) ![Mobile](https://img.shields.io/badge/works_on-mobile_%26_PC-b89a80?style=flat-square)
 
 <a href="https://basuraj.tech.c0m.to"><img src="screenshots/demo.gif" width="85%" alt="TAURUS demo: intro, games, tools, QR generator and AI"></a>
 
@@ -50,16 +50,16 @@ Create a free account and your scores, levels and play history are saved automat
 <td><a href="https://basuraj.tech.c0m.to/2048"><img src="screenshots/2048.jpg" alt="2048 Mania"></a><br><b>🔢 2048 Mania</b>: slide, merge, chase the 2048 tile.</td>
 <td valign="top">
 
-**…and 13 more:**
+**…and 12 more:**
 | | |
 |---|---|
-| 🏁 [Asphalt Rush](https://basuraj.tech.c0m.to/asphalt) | ⛰️ [Summit Rush](https://basuraj.tech.c0m.to/hill) |
-| 🚙 [Hill Climb Racing](https://basuraj.tech.c0m.to/hillclimb) | 🌍 [Open World Wreckers](https://basuraj.tech.c0m.to/openworld) |
-| 💥 [Wreckers Classic](https://basuraj.tech.c0m.to/world) | 🕹️ [Pixel Rivals](https://basuraj.tech.c0m.to/arena) |
-| 🏹 [Golden Arrow](https://basuraj.tech.c0m.to/archery) | 🧱 [Stack Tower](https://basuraj.tech.c0m.to/stacktower) |
-| ⭕ [Perfect Circle](https://basuraj.tech.c0m.to/circle) | 🌾 [Harvestor.io](https://basuraj.tech.c0m.to/farm) |
-| ♟️ [Chess](https://basuraj.tech.c0m.to/chess) | 🔴 [Checkers](https://basuraj.tech.c0m.to/checkers) |
-| 🔵 [Connect Four AI](https://basuraj.tech.c0m.to/connectfour) | ❌ [Tic-Tac-Toe AI](https://basuraj.tech.c0m.to/tictactoe) |
+| ⛰️ [Summit Rush](https://basuraj.tech.c0m.to/hill) | 🏁 [Asphalt Rush](https://basuraj.tech.c0m.to/asphalt) |
+| 🌍 [Open World Wreckers](https://basuraj.tech.c0m.to/openworld) | 💥 [Wreckers Classic](https://basuraj.tech.c0m.to/world) |
+| 🕹️ [Pixel Rivals](https://basuraj.tech.c0m.to/arena) | 🏹 [Golden Arrow](https://basuraj.tech.c0m.to/archery) |
+| 🧱 [Stack Tower](https://basuraj.tech.c0m.to/stacktower) | ⭕ [Perfect Circle](https://basuraj.tech.c0m.to/circle) |
+| 🌾 [Harvestor.io](https://basuraj.tech.c0m.to/farm) | ♟️ [Chess](https://basuraj.tech.c0m.to/chess) |
+| 🔴 [Checkers](https://basuraj.tech.c0m.to/checkers) | 🔵 [Connect Four AI](https://basuraj.tech.c0m.to/connectfour) |
+| ❌ [Tic-Tac-Toe AI](https://basuraj.tech.c0m.to/tictactoe) | |
 
 </td>
 </tr>

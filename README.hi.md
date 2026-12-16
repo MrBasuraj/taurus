@@ -25,14 +25,14 @@
 
 <img src="screenshots/games.jpg" width="100%" alt="गेम ज़ोन">
 
-**19 फ़्री गेम्स** — रेसिंग, 3D, पज़ल, शतरंज, स्नेक, फ़्लैपी और बहुत कुछ। फ़्री अकाउंट बनाओ तो आपके स्कोर, लेवल और खेलने की हिस्ट्री अपने-आप सेव होती है।
+**18 फ़्री गेम्स** — रेसिंग, 3D, पज़ल, शतरंज, स्नेक, फ़्लैपी और बहुत कुछ। फ़्री अकाउंट बनाओ तो आपके स्कोर, लेवल और खेलने की हिस्ट्री अपने-आप सेव होती है।
 
 | | |
 |---|---|
 | 🏎️ [NEON APEX](https://basuraj.tech.c0m.to/race) — 3D नियॉन रेसिंग | 🌃 [Neon Drift](https://basuraj.tech.c0m.to/neondrift) — रात का हाईवे |
 | 🐍 [Snake Royale](https://basuraj.tech.c0m.to/snake) | 🐦 [Aether Wing](https://basuraj.tech.c0m.to/flappybird) |
 | 🔢 [2048 Mania](https://basuraj.tech.c0m.to/2048) | ♟️ [Chess](https://basuraj.tech.c0m.to/chess) |
-| 🚙 [Hill Climb Racing](https://basuraj.tech.c0m.to/hillclimb) | 🏹 [Golden Arrow](https://basuraj.tech.c0m.to/archery) |
+| ⛰️ [Summit Rush](https://basuraj.tech.c0m.to/hill) — पहाड़ों पर रेस | 🏹 [Golden Arrow](https://basuraj.tech.c0m.to/archery) |
 
 …और [बाकी सारे गेम्स यहाँ](https://basuraj.tech.c0m.to/games)।
 
