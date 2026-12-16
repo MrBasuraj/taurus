@@ -6,7 +6,7 @@
 
 **No downloads. No installs. Just open and play, on phone or PC.**
 
-<a href="https://basuraj.tech.c0m.to"><img src="https://img.shields.io/badge/▶_VISIT_THE_SITE-basuraj.tech.c0m.to-3b82f6?style=for-the-badge" alt="Visit the site"></a>
+<a href="https://basuraj.tech.c0m.to"><img src="https://img.shields.io/badge/▶_VISIT_THE_SITE-basuraj.tech.c0m.to-ff7c24?style=for-the-badge" alt="Visit the site"></a>
 
 <a href="https://github.com/MrBasuraj"><img src="https://img.shields.io/github/followers/MrBasuraj?label=Follow&style=social" alt="Follow"></a> <a href="https://github.com/MrBasuraj/taurus"><img src="https://img.shields.io/github/stars/MrBasuraj/taurus?style=social" alt="Stars"></a>
 
@@ -77,6 +77,17 @@ Create a free account and your scores, levels and play history are saved automat
 ## 🤖 AI Assistant · [Try it →](https://basuraj.tech.c0m.to/ai)
 
 Chat with AI, get homework help, solve math step by step and generate images, all in the browser. Log in to save your chats.
+
+<table>
+<tr>
+<td width="50%"><a href="https://basuraj.tech.c0m.to/ai"><img src="screenshots/ai.jpg" alt="AI Assistant"></a></td>
+<td width="50%"><a href="https://basuraj.tech.c0m.to/login"><img src="screenshots/login.jpg" alt="Sign in"></a></td>
+</tr>
+<tr>
+<td align="center"><b>🤖 AI Assistant</b></td>
+<td align="center"><b>🔐 Free account</b>: username + password, human-verified sign-up</td>
+</tr>
+</table>
 
 ---
 
