@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 Ideas, questions & high scores
+    url: https://github.com/MrBasuraj/taurus/discussions
+    about: Chat with other players in Discussions
+  - name: ✉️ Private message
+    url: https://basuraj.tech.c0m.to/contactus
+    about: Use the contact page on the website

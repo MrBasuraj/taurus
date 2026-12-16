@@ -1,0 +1,25 @@
+name: 🎮 Request a game
+description: Suggest a new game for TAURUS
+title: "[Game request] "
+labels: ["game request"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! Every idea is read. Popular requests (👍 reactions) get built first."
+  - type: input
+    id: name
+    attributes:
+      label: Game idea
+      placeholder: "e.g. Subway runner, Ludo, Car parking, Minecraft-style builder"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: How should it play?
+      placeholder: "Controls, levels, what makes it fun…"
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where do you play most?
+      options: ["Phone", "PC / laptop", "Both"]

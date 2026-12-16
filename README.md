@@ -1,22 +1,35 @@
 <div align="center">
 
-# 🎮 Basuraj's Website
+**English** · [हिन्दी](README.hi.md)
 
-### Free browser games · AI assistant · Handy online tools
+# 🐂 TAURUS
+### Basuraj's Website: free browser games · AI assistant · handy online tools
 
 **No downloads. No installs. Just open and play, on phone or PC.**
 
 <a href="https://basuraj.tech.c0m.to"><img src="https://img.shields.io/badge/▶_VISIT_THE_SITE-basuraj.tech.c0m.to-ff7c24?style=for-the-badge" alt="Visit the site"></a>
 
+<a href="https://basuraj.tech.c0m.to/games"><img src="https://img.shields.io/badge/🎮_Play_games-1a0f08?style=for-the-badge" alt="Play games"></a> <a href="https://basuraj.tech.c0m.to/ai"><img src="https://img.shields.io/badge/🤖_Try_the_AI-1a0f08?style=for-the-badge" alt="Try the AI"></a> <a href="https://basuraj.tech.c0m.to/tools"><img src="https://img.shields.io/badge/⚙️_Free_tools-1a0f08?style=for-the-badge" alt="Free tools"></a>
+
 <a href="https://github.com/MrBasuraj"><img src="https://img.shields.io/github/followers/MrBasuraj?label=Follow&style=social" alt="Follow"></a> <a href="https://github.com/MrBasuraj/taurus"><img src="https://img.shields.io/github/stars/MrBasuraj/taurus?style=social" alt="Stars"></a>
 
-![Games](https://img.shields.io/badge/games-19-ff2d95?style=flat-square) ![Tools](https://img.shields.io/badge/tools-9-22c55e?style=flat-square) ![Price](https://img.shields.io/badge/price-100%25_free-f59e0b?style=flat-square) ![Mobile](https://img.shields.io/badge/works_on-mobile_%26_PC-8b5cf6?style=flat-square)
+![Games](https://img.shields.io/badge/games-19-ff7c24?style=flat-square) ![Tools](https://img.shields.io/badge/tools-9-ffc46b?style=flat-square) ![Price](https://img.shields.io/badge/price-100%25_free-e8641a?style=flat-square) ![Mobile](https://img.shields.io/badge/works_on-mobile_%26_PC-b89a80?style=flat-square)
 
-<img src="screenshots/home.jpg" width="80%" alt="Home page">
+<a href="https://basuraj.tech.c0m.to"><img src="screenshots/demo.gif" width="85%" alt="TAURUS demo: intro, games, tools, QR generator and AI"></a>
+
+<sub>⭐ <b>Star this repo</b> to get notified when new games drop!</sub>
+
+</div>
+
+<div align="center">
+
+**[🎮 Games](#games) · [⚙️ Tools](#tools) · [🤖 AI](#ai) · [✨ Why](#why) · [💬 Request a game](#request) · [📈 Star history](#stars)**
 
 </div>
 
 ---
+
+<a id="games"></a>
 
 ## 🎮 Game Zone · [Play now →](https://basuraj.tech.c0m.to/games)
 
@@ -54,6 +67,8 @@ Create a free account and your scores, levels and play history are saved automat
 
 ---
 
+<a id="tools"></a>
+
 ## ⚙️ Free Online Tools · [Open tools →](https://basuraj.tech.c0m.to/tools)
 
 <table>
@@ -74,6 +89,8 @@ Create a free account and your scores, levels and play history are saved automat
 
 ---
 
+<a id="ai"></a>
+
 ## 🤖 AI Assistant · [Try it →](https://basuraj.tech.c0m.to/ai)
 
 Chat with AI, get homework help, solve math step by step and generate images, all in the browser. Log in to save your chats.
@@ -91,6 +108,8 @@ Chat with AI, get homework help, solve math step by step and generate images, al
 
 ---
 
+<a id="why"></a>
+
 ## ✨ Why you'll like it
 
 - 🆓 **Completely free**: no paywalls, no app to install
@@ -100,12 +119,30 @@ Chat with AI, get homework help, solve math step by step and generate images, al
 
 ---
 
-## 💬 Feedback
+<a id="request"></a>
 
-Found a bug or have an idea for a new game or tool?
-👉 [Open an issue](../../issues) or use the [Contact page](https://basuraj.tech.c0m.to/contactus).
+## 💬 Request a game / Feedback
 
-⭐ **If you enjoy the site, star this repo** and [**follow @MrBasuraj**](https://github.com/MrBasuraj) for new games!
+The next game could be **your idea**. Every request is read!
+
+| | |
+|---|---|
+| 🎮 **Want a new game?** | [**Request a game →**](../../issues/new?template=game_request.yml) |
+| 🐞 **Something broken?** | [**Report a bug →**](../../issues/new?template=bug_report.yml) |
+| 💡 **Ideas, questions, show your high score** | [**Discussions →**](../../discussions) |
+| ✉️ **Private message** | [Contact page](https://basuraj.tech.c0m.to/contactus) |
+
+---
+
+<a id="stars"></a>
+
+## 📈 Star history
+
+<a href="https://star-history.com/#MrBasuraj/taurus&Date"><img src="https://api.star-history.com/svg?repos=MrBasuraj/taurus&type=Date&theme=dark" width="70%" alt="Star history"></a>
+
+### ⭐ Support the project
+
+It's free and always will be. The best way to help is to **star this repo**, **follow [@MrBasuraj](https://github.com/MrBasuraj)** and **share the site with a friend** who likes games. It really helps a student developer keep going!
 
 ---
 
